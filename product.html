@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Product Details - QuickKart</title>
+
+		<!-- Bootstrap CSS CDN -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+			rel="stylesheet">
+		<!-- Bootstrap Icons CDN -->
+		<link rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+		<!-- Font Awesome CDN -->
+		<link rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+		<!-- Custom CSS -->
+		<link rel="stylesheet" href="css/product.css">
+
+	</head>
+	<body>
+        <!-- Navbar Section -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-1 fw-bold px-4 text-warning"
+                    href="index.html">Quick<span
+                        class="text-success">Kart</span></a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarQuickKart" aria-controls="navbarQuickKart"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarQuickKart">
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center w-100 gap-3 gap-lg-4">
+                        <div class="dropdown px-lg-4">
+                            <h5 class="fs-5 fw-bold m-0">Delivery in 12 minutes</h5>
+                            <button
+                                class="btn btn-light bg-transparent dropdown-toggle border-0 p-0"
+                                type="button" id="locationDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Select Location
+                            </button>
+                            <ul class="dropdown-menu"
+                                aria-labelledby="locationDropdown">
+                                <li><a class="dropdown-item" href="#">New York</a></li>
+                                <li><a class="dropdown-item" href="#">Los Angeles</a></li>
+                                <li><a class="dropdown-item" href="#">Chicago</a></li>
+                                <li><a class="dropdown-item" href="#">Houston</a></li>
+                                <li><a class="dropdown-item" href="#">Miami</a></li>
+                            </ul>
+                        </div>
+
+                        <form class="search-bar flex-grow-1">
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0">
+                                    <i class="bi bi-search"></i>
+                                </span>
+                                <input type="text"
+                                    class="form-control border-start-0 bg-light"
+                                    placeholder="Search &quot;paneer&quot;">
+                            </div>
+                        </form>
+
+                        <div class="d-flex flex-column flex-sm-row gap-2 ms-lg-auto">
+                            <button class="btn btn-outline-primary px-4 w-sm-auto"
+                                data-bs-toggle="modal" data-bs-target="#staticBackdrop">Login</button>
+                            <button class="btn btn-success px-3 w-100 w-sm-auto" data-bs-toggle="modal"
+                                data-bs-target="#cartModal">
+                                <i class="bi bi-cart"></i> My Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container my-4">
+			<div class="row g-4">
+				<div class="col-lg-6">
+					<div class="product-hero p-4">
+						<div class="text-center mb-4">
+							<img class="img-fluid"
+								style="max-height: 360px;"
+								src="images/Limon-Crunchy-Crisps.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps">
+						</div>
+						<div
+							class="d-flex align-items-center gap-2 justify-content-center thumb-list flex-wrap">
+							<img
+								class="active"
+								src="images/Limon-Crunchy-Crisps.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps front">
+							<img
+								src="images/Limon-Crunchy-Crisps1.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps back">
+							<img
+								src="images/Limon-Crunchy-Crisps2.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps nutrition">
+							<img
+								src="images/Limon-Crunchy-Crisps3.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps ingredients">
+							<img
+								src="images/Limon-Crunchy-Crisps4.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps pack">
+							<img
+								src="images/Limon-Crunchy-Crisps5.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps pack">
+								<img
+								src="images/Limon-Crunchy-Crisps6.jpg"
+								alt="Cheetos Flamin' Hot Limon Crunchy Crisps pack">
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-6">
+					<div class="d-flex flex-column h-100">
+						<div class="mb-3">
+							<div class="breadcrumb-pill mb-2">
+								Home / Chips &amp; Crisps / Cheetos Flamin' Hot Limon
+								Crunchy Crisps
+							</div>
+							<h3 class="product-title mb-2">Cheetos Flamin' Hot Limon
+								Crunchy Crisps</h3>
+							<div class="product-size mb-1">28.3 g</div>
+							<div class="d-flex align-items-center gap-3">
+								<div class="product-price">₹210</div>
+								<span class="text-muted"
+									style="font-size: 0.8rem;">(Inclusive
+									of all taxes)</span>
+							</div>
+							<div class="mt-3">
+								<a href="myCart.html"
+									class="btn btn-success px-4 py-2" data-bs-toggle="modal" data-bs-target="#cartModal">Add to
+									cart</a>
+							</div>
+						</div>
+
+						<div class="why-card p-3 mb-4">
+						<h6 class="fw-bold mb-3">Why shop from QuickKart?</h6>
+							<div class="d-flex gap-3 mb-3">
+								<div class="why-icon"><i
+										class="bi bi-lightning-charge"></i></div>
+								<div>
+									<div class="fw-semibold">Round The Clock
+										Delivery</div>
+									<div class="text-muted"
+										style="font-size: 0.85rem;">Get items
+										delivered to your doorstep from dark
+										stores near you, whenever you need
+										them.</div>
+								</div>
+							</div>
+							<div class="d-flex gap-3 mb-3">
+								<div class="why-icon"><i
+										class="bi bi-tags"></i></div>
+								<div>
+									<div class="fw-semibold">Best Prices &amp;
+										Offers</div>
+									<div class="text-muted"
+										style="font-size: 0.85rem;">Best price
+										destination with offers directly from
+										the manufacturers.</div>
+								</div>
+							</div>
+							<div class="d-flex gap-3">
+								<div class="why-icon"><i
+										class="bi bi-bag-check"></i></div>
+								<div>
+									<div class="fw-semibold">Wide Assortment</div>
+									<div class="text-muted"
+										style="font-size: 0.85rem;">Choose from
+										30,000+ products across food, personal
+										care, household &amp; other categories.</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<section class="mt-5">
+				<h5 class="fw-bold mb-3">Product Details</h5>
+				<div class="details-grid p-3">
+					<div class="row gy-3">
+						<div class="col-6 col-md-3">
+							<div class="label">Flavour</div>
+							<div class="fw-semibold">Flamin' Hot Limon</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Brand</div>
+							<div class="fw-semibold">Cheetos</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Shelf Life</div>
+							<div class="fw-semibold">9 months</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Country of Origin</div>
+							<div class="fw-semibold">India</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Dietary Preference</div>
+							<div class="fw-semibold">Vegetarian</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Packaging Type</div>
+							<div class="fw-semibold">Pack</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Net Weight</div>
+							<div class="fw-semibold">28.3 g</div>
+						</div>
+						<div class="col-6 col-md-3">
+							<div class="label">Storage</div>
+							<div class="fw-semibold">Store in a cool, dry
+								place</div>
+						</div>
+					</div>
+				</div>
+			</section>
+	</main>
+
+	<!-- Footer Section -->
+	<footer class="bg-light footer-links mt-5 pt-3 border-top">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Useful Links -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <h5 class="fw-bold mb-3">Useful Links</h5>
+                        <div class="row g-2">
+                            <div class="col-6 col-md-4">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Blog</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Privacy</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Terms</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">FAQs</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Security</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Partner</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Franchise</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Seller</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Warehouse</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Deliver</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Resources</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Recipes</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Bistro</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">District</a></li>
+                                        <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">QuickKart
+                                            Amnulance</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="col-lg-8 col-md-6">
+                        <div class="d-flex gap-4 align-items-center mb-3">
+                            <h5 class="fw-bold mb-0">Categories</h5>
+                            <a href="#"
+                                class="text-decoration-none">see
+                                all</a>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Vegetables
+                                            & Fruits</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Cold
+                                            Drinks & Juices</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Bakery
+                                            & Biscuits</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Dry
+                                            Fruits, Masala & Oil</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Paan
+                                            Corner</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Pharma
+                                            & Wellness</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Personal
+                                            Care</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Magazines</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Electronics
+                                            & Electricals</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Toys
+                                            & Games</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Dairy
+                                            & Breakfast</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Instant
+                                            & Frozen Food</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Sweet
+                                            Tooth</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Sauces
+                                            & Spreads</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Organic
+                                            & Premium</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Cleaning
+                                            Essentials</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Pet
+                                            Care</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Kitchen
+                                            & Dining</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Stationery
+                                            Needs</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Print
+                                            Store</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Munchies</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Tea,
+                                            Coffee & Milk Drinks</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Atta,
+                                            Rice & Dal</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Chicken,
+                                            Meat & Fish</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Baby
+                                            Care</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Home
+                                            Furnishing & Decor</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Beauty
+                                            & Cosmetics</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Fashion
+                                            & Accessories</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">Books</a></li>
+                                    <li class="mb-2"><a href="#"
+                                            class="text-decoration-none text-dark small">E-Gift
+                                            Cards</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bottom Footer Section -->
+        <footer class="bg-light border-top py-4">
+            <div class="container">
+                <div class="row align-items-center gy-3 mb-4">
+                    <div class="col-12 col-md-4 text-center text-md-start">
+                        <p class="text-muted small mb-0">© Quick Commerce Private Limited, 2024-2026</p>
+                    </div>
+                    <div class="col-12 col-md-4 text-center">
+                        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-2">
+                            <span class="text-muted small">Download App</span>
+                            <div class="d-flex gap-2">
+                                <a href="#">
+                                    <img class="app-badge" src="images/App-store.avif" alt="App Store">
+                                </a>
+                                <a href="#">
+                                    <img class="app-badge" src="images/Google-Play.avif" alt="Google Play">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="d-flex justify-content-center justify-content-md-end gap-3">
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <p class="text-muted small mb-0">
+                            "QuickKart" is owned & managed by "Quick Commerce Private Limited" and is not related, linked or interconnected in whatsoever manner or nature, to any other competing service.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+		<!-- CART MODAL -->
+<div class="modal fade cart-modal" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-scrollable modal-dialog-end">
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">My Cart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+
+                <div class="alert savings-box alert-success p-2">
+                    Your total savings <span>₹30</span>
+                </div>
+
+                <!-- Item -->
+                <div class="delivery-box mb-2 bg-white">
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-stopwatch text-success fs-4"></i>
+                        <div>
+                            <b class="shift-time">Delivery in 9 minutes</b>
+                            <p class="shift-item text-muted">Shipment of 1
+                                item</p>
+                        </div>
+                    </div>
+
+                    <div class="product-row">
+                        <img src="images/Limon-Crunchy-Crisps.jpg">
+                        <div class="flex-grow-1">
+                            <p class="img-title mb-0">The Whole Truth Orange
+                                71%
+                                Dark...</p>
+                            <small class="weight">80 g</small>
+                            <p class="price">₹301 <span>₹310</span></p>
+                        </div>
+                        <div class="qty-box">
+                            <button class="btn btn-success d-flex" href="#">
+                                <a class="decrease" href="#">-</a>
+                                <a class="count" href="#">1</a>
+                                <a class="increase" href="#">+</a>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second item -->
+                <div class="delivery-box  mb-2 bg-white">
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-stopwatch text-success fs-4"></i>
+                        <div>
+                            <b class="shift-time">Delivery in 13 minutes</b>
+                            <p class="shift-item small text-muted">Shipment of 1
+                                item</p>
+                        </div>
+                    </div>
+
+                    <div class="product-row">
+                        <img src="images/Limon-Crunchy-Crisps.jpg">
+                        <div class="flex-grow-1">
+                            <p class="img-title mb-0">The Cinnamon Kitchen
+                                Cacao...</p>
+                            <small class="weight">50 g</small>
+                            <p class="price">₹189 <span>₹210</span></p>
+                        </div>
+                        <div class="qty-box">
+                            <button class="btn btn-success d-flex" href="#">
+                                <a class="decrease" href="#">-</a>
+                                <a class="count" href="#">1</a>
+                                <a class="increase" href="#">+</a>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bill -->
+                <div class="bill-box">
+                    <div class="bill-body">
+                        <h6 class="title">Bill Details</h6>
+                        <div class="items">
+                            <div class="item">
+                                <div class="left-part">
+                                    <i class="fa-solid fa-list"></i>
+                                    <span class="text">Items total</span>
+                                    <span class="saved text-primary">Saved
+                                        ₹30</span>
+                                </div>
+                                <div class="right-part"><span
+                                        class="old-price">₹520</span>
+                                    <span>₹490</span>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="left-part">
+                                    <i class="fa-solid fa-truck"></i>
+                                    <span class="text">Delivery charge</span>
+                                    <i class="fa-solid fa-stopwatch small"></i>
+                                </div>
+                                <div class="right-part">
+                                    <span class="text-primary">FREE</span>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="left-part">
+                                    <i
+                                        class="fa-solid fa-hand-holding"></i>
+                                    <span
+                                        class="text">Handling charge</span> <i
+                                        class="fa-solid fa-stopwatch small"></i>
+                                </div>
+                                <div class="right-part">
+                                    <span>₹2</span>
+                                </div>
+                            </div>
+
+                            <h6 class="total pt-2">Grand total <span
+                                    class="right-part">₹492</span></h6>
+                        </div>
+                    </div>
+                    <p class="savings-total-box text-primary">Your total savings
+                        <span>₹30</span></p>
+                </div>
+
+                <div class="policy-box">
+                    <h5>Cancellation Policy</h5>
+                    <p>Orders cannot be cancelled once packed for delivery. In
+                        case of unexpected delays, a refund will be provided, if
+                        applicable.</p>
+                </div>
+
+                <div class="whole-box"></div>
+            </div>
+
+            <div class="modal-footer">
+                <div class="d-flex justify-content-between align-items-center w-100">
+                    <div>
+                        <h5 class="m-0">₹492</h5>
+                        <p class="mb-0 text-muted small">TOTAL</p>
+                    </div>
+                    <button class="btn btn-success login-btn" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                        Login to Proceed >
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-body p-4">
+                <div class="d-flex align-items-center mb-3">
+                        <button class="btn btn-link p-0 fs-3 text-dark text-decoration-none me-2" type="button" data-bs-dismiss="modal" aria-label="Close">&larr;</button>
+                        <div class="flex-grow-1 text-center me-5">
+                                <img src="images/app_logo.png" class="img-fluid logo" alt="QuickKart Logo">
+                        </div>
+                </div>
+
+                <h4 class="text-center fw-bold mt-3">India's last minute app</h4>
+                <p class="text-center text-muted mb-3">Log in or Sign up</p>
+
+                <div class="row justify-content-center">
+                        <div class="col-12 col-md-8">
+                                <div class="input-group mb-3">
+                                        <span class="input-group-text">+91</span>
+                                        <input type="tel" class="form-control" placeholder="Enter mobile number">
+                                </div>
+
+                                <button class="btn btn-secondary w-100 fw-semibold" type="button" disabled>Continue</button>
+                        </div>
+                </div>
+
+                <p class="text-center text-muted small mt-3 mb-0">
+                        By continuing, you agree to our
+                        <a class="text-decoration-none" href="#">Terms of service</a> &
+                        <a class="text-decoration-none" href="#">Privacy policy</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+	
+		<!-- Bootstrap JS CDN -->
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>
