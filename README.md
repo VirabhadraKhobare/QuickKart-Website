@@ -43,38 +43,6 @@ QuickKart-Website/
 
 The pages reference image assets from the `images/` directory. Keep those paths and filenames intact when moving or adding assets.
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- A modern web browser (Chrome, Firefox, Edge, or Safari).
-- A local static web server is recommended.
-
-### Run locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/VirabhadraKhobare/QuickKart-Website.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd QuickKart-Website
-   ```
-
-3. Start a local server. For example, with Python:
-
-   ```bash
-   # Python 3
-   python -m http.server 8000
-   ```
-
-4. Visit [http://localhost:8000](http://localhost:8000) in your browser.
-
-You can also open `index.html` directly, but using a local server more closely matches a normal website environment.
-
 ## 🧭 Pages
 
 | Page | Description |
